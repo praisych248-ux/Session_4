@@ -1,0 +1,75 @@
+#conditional statment:
+age =int(input("enter your age:"))
+if age>=18:
+    print("eligible for vote:")
+
+
+#if_else:
+age = int(input("enter your age:"))
+if age>=18:
+    print("eligible for vote:")
+else:
+    print("not eligible for vote:")
+
+
+#Grade calculation:
+
+marks = int(input("enter your marks:"))
+if marks>=90:
+    print("grade A")
+elif marks>=80:
+    print("Grade B")
+elif marks>=70:
+    print("Grade C")
+elif marks>=55:
+    print("Grade D")
+else:
+    print("Fail")
+
+
+#Blood donation Eligiblity:
+age = int(input("enter your age:"))
+weight = int(input("enter your weight:"))
+if age>=18:
+    if weight>=50:
+        print("eligible for vote:")
+    else:
+        print("not eligible for vote (weight is less than 50):")
+else:
+    print("not eligible (age is less than 18):")
+
+
+
+# Instagram account eligiblility
+age = int(input("enter your age:"))
+if age>=13:
+    print("eligible for creating instagram account:")
+else: 
+    print("not eligible for creating instagram account:")
+
+
+#Zomato late night order:
+age = int(input("enter you age:"))
+time = int(input("enter your time(0-23)"))
+
+if age>=18:
+    if time>=22 or time<=2:
+        print("order allowed")
+    else: 
+        print("order not allowed")
+else:
+    print("order not allowed:")
+
+    
+
+#cricket team score maker:
+score = int(input("Enter your team's score: "))
+
+if score >= 200:
+    print("High Score!")
+elif score >= 150:
+    print("Good Score")
+elif score >= 100:
+    print("Average")
+else:
+    print("Needs Improvement")
